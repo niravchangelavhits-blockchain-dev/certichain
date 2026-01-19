@@ -1,0 +1,78 @@
+<svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+	 width="1588.647px" height="1102.477px" viewBox="0 0 1588.647 1102.477" xml:space="preserve">
+<defs>
+    <style type="text/css">
+        .font-main { font-family: 'Raleway', 'Segoe UI', sans-serif; fill: #FFFFFF; }
+        .cert-title { font-size: 85px; font-weight: 300; }
+        .cert-subtitle { font-size: 85px; font-weight: 600; }
+        .recipient-text { font-size: 50px; font-weight: 900; letter-spacing: 29px; }
+        .description-text { font-size: 26px; font-weight: 400; letter-spacing: 1px; }
+        .label-text { font-size: 18px; opacity: 0.9; }
+        .sig-name { font-size: 22px; font-weight: 500; }
+    </style>
+    
+    <linearGradient id="SVGID_1_" gradientUnits="userSpaceOnUse" x1="177.0229" y1="984.7881" x2="1330.7745" y2="175.3041">
+        <stop offset="0" style="stop-color:#EE2D6A"/>
+        <stop offset="0.3324" style="stop-color:#A25491"/>
+        <stop offset="0.5" style="stop-color:#775EA8"/>
+        <stop offset="1" style="stop-color:#32C2F2"/>
+    </linearGradient>
+
+    <linearGradient id="SVGID_2_" gradientUnits="userSpaceOnUse" x1="558" y1="130" x2="558" y2="960">
+		<stop offset="0" style="stop-color:#FFFFFF;stop-opacity:0.4"/>
+		<stop offset="1" style="stop-color:#000000;stop-opacity:0"/>
+	</linearGradient>
+</defs>
+
+<rect fill="#E3D8EB" width="1588.647" height="1102.477"/>
+<rect x="79.02" y="99.461" fill="url(#SVGID_1_)" width="1437.417" height="899.666"/>
+
+<g opacity="0.2" stroke="#FFFFFF" fill="none" stroke-width="2">
+    <path d="M125,100 Q180,550 125,900 M185,100 Q240,550 185,900 M245,100 Q300,550 245,900 M305,100 Q360,550 305,900 M1300,100 Q1200,550 1300,900 M1360,100 Q1260,550 1360,900 M1420,100 Q1320,550 1420,900"/>
+</g>
+
+<circle fill="url(#SVGID_2_)" cx="558.328" cy="545.056" r="415.911" opacity="1"/>
+<circle cx="1072.274" cy="554.967" r="402.789" fill="url(#SVGID_2_)" opacity=""/>
+
+<g stroke="#FFFFFF" fill="none" stroke-width="3">
+    <polyline points="84,911.5 352.8,911.5 383.1,881.3 741.3,881.3 803.8,943.8 839.9,943.8"/>
+    <circle cx="854.6" cy="943.8" r="14.7"/>
+    <polyline points="810.7,362.9 895.7,277.9 1115.8,277.9 1134,259.7 1516.6,259.7"/>
+	<circle cx="803.3" cy="374.9" r="13.1"/>
+</g>
+
+<g transform="translate(160, 160)">
+    <path fill="#FFFFFF" d="M0,0 L60,0 L30,40 L60,80 L0,80 L30,40 Z"/> <text x="80" y="30" class="font-main" style="font-size:24px; font-weight:600">{{ISSUER_ORGANIZATION}}</text>
+    <text x="80" y="60" class="font-main" style="font-size:18px; letter-spacing:2px">DIGITAL HACKATHON</text>
+</g>
+
+<text x="160" y="350" class="font-main cert-title">{{CERTIFICATE_TYPE}}</text>
+<text x="160" y="440" class="font-main cert-subtitle">Certificate</text>
+
+<g transform="translate(160, 480)">
+    <rect width="780" height="130" fill="none" stroke="#FFFFFF" stroke-width="4"/>
+    <text x="395" y="85" class="font-main recipient-text" text-anchor="middle">{{RECIPIENT_NAME}}</text>
+</g>
+
+<text x="160" y="660" class="font-main description-text" text-anchor="middle">{{CERTIFICATE_DESCRIPTION_LINES}}</text>
+
+<g transform="translate(160, 830)">
+    <line x1="0" y1="0" x2="240" y2="0" stroke="#FFFFFF" stroke-width="2"/>
+    <text x="120" y="35" class="font-main sig-name" text-anchor="middle">{{ISSUER_NAME}}</text>
+    <text x="120" y="60" class="font-main label-text" text-anchor="middle">Issuer</text>
+    
+    <text x="450" y="35" class="font-main sig-name" text-anchor="middle">{{ISSUE_DATE}}</text>
+</g>
+
+<g transform="translate(1250, 450)">
+    <path fill="#1A1A5E" d="M-60,160 L-10,240 L40,220 L90,240 L140,160 Z"/>
+    <circle cx="40" cy="50" r="115" fill="#FFFFFF"/>
+    <circle cx="40" cy="50" r="100" fill="none" stroke="#1A1A5E" stroke-width="4"/>
+    <text x="40" y="40" font-family="Arial Black" font-size="55" fill="#1A1A5E" text-anchor="middle">Status</text>
+    <text x="40" y="75" font-family="Raleway" font-size="22" font-weight="700" fill="#1A1A5E" text-anchor="middle" letter-spacing="4">{{CERTIFICATE_STATUS}}</text>
+    <polygon points="40,90 44,100 55,100 46,108 50,118 40,111 30,118 34,108 25,100 36,100" fill="#1A1A5E"/>
+</g>
+
+<text x="1300" y="960" class="font-main label-text" text-anchor="end" style="font-size:20px;">ID: {{CERTIFICATE_ID}}</text>
+
+</svg>

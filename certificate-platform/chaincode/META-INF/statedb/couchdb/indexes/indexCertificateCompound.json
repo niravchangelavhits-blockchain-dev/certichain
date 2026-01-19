@@ -1,0 +1,8 @@
+{
+  "index": {
+    "fields": ["docType", "issuer.issuerId", "status", "issuedAt"]
+  },
+  "ddoc": "indexCertificateCompoundDoc",
+  "name": "indexCertificateCompound",
+  "type": "json"
+}

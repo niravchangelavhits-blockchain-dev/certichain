@@ -1,0 +1,8 @@
+{
+  "index": {
+    "fields": ["docType", "type", "status"]
+  },
+  "ddoc": "indexCertificateByTypeDoc",
+  "name": "indexCertificateByType",
+  "type": "json"
+}

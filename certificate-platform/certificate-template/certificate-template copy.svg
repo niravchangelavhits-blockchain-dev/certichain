@@ -1,0 +1,191 @@
+<svg version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1294 898" xml:space="preserve">
+<defs>
+<style type="text/css">
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&amp;family=Raleway:wght@100;300;400;600&amp;display=swap');
+
+.certificate-title { 
+  font-family: 'Raleway', sans-serif; 
+  font-size: 60px; 
+  font-weight: 100; 
+  letter-spacing: 35px;
+  fill: #00FFFF;
+  text-transform: uppercase;
+}
+.certificate-type { 
+  font-family: 'Raleway', sans-serif; 
+  font-size: 26px; 
+  font-weight: 600; 
+  letter-spacing: 15px;
+  fill: #00FFFF;
+  text-transform: uppercase;
+}
+.presented-label { 
+  font-family: 'Raleway', sans-serif; 
+  font-size: 16px; 
+  font-weight: 400; 
+  letter-spacing: 5px;
+  fill: #FFFFFF;
+  text-transform: uppercase;
+}
+.recipient-name { 
+  font-family: 'Playfair Display', serif; 
+  font-size: 95px; 
+  font-weight: 400;
+  font-style: italic;
+  fill: #FFFFFF;
+}
+.certificate-description { 
+  font-family: 'Raleway', sans-serif; 
+  font-size: 14px; 
+  font-weight: 300; 
+  letter-spacing: 2px;
+  fill: #FFFFFF;
+  opacity: 0.8;
+}
+.signature-label { 
+  font-family: 'Raleway', sans-serif; 
+  font-size: 11px; 
+  font-weight: 300; 
+  letter-spacing: 3px;
+  fill: #FFFFFF;
+  text-transform: uppercase;
+}
+.signature-name { 
+  font-family: 'Playfair Display', serif; 
+  font-size: 24px; 
+  font-weight: 400;
+  fill: #FFFFFF;
+}
+.certificate-id { 
+  font-family: 'Raleway', sans-serif; 
+  font-size: 10px; 
+  font-weight: 300; 
+  letter-spacing: 2px;
+  fill: #00FFFF;
+  opacity: 0.6;
+}
+.status-text { 
+  font-family: 'Raleway', sans-serif; 
+  font-size: 14px; 
+  font-weight: 400; 
+  letter-spacing: 3px;
+  fill: #00FFFF;
+  text-transform: uppercase;
+}
+</style>
+
+<!-- Gradients -->
+<radialGradient id="bgGradient" cx="649.9131" cy="438.1211" r="476.7469" gradientUnits="userSpaceOnUse">
+  <stop offset="0" style="stop-color:#002765"/>
+  <stop offset="0.9969" style="stop-color:#011038"/>
+</radialGradient>
+</defs>
+
+<!-- Background -->
+<rect x="82.072" y="74.622" fill="url(#bgGradient)" width="1135.683" height="726.997"/>
+
+<!-- Decorative Frame Elements (from original) -->
+<g opacity="0.1">
+  <!-- Top Left Corner -->
+  <rect x="110" y="100" width="200" height="2" fill="#00FFFF"/>
+  <rect x="110" y="100" width="2" height="50" fill="#00FFFF"/>
+  <rect x="148" y="125" width="5" height="5" fill="#00FFFF"/>
+  <rect x="148" y="145" width="5" height="5" fill="#00FFFF"/>
+  <rect x="148" y="165" width="5" height="5" fill="#00FFFF"/>
+  
+  <!-- Top Right Corner -->
+  <rect x="984" y="100" width="200" height="2" fill="#00FFFF"/>
+  <rect x="1182" y="100" width="2" height="50" fill="#00FFFF"/>
+  <rect x="1140" y="125" width="5" height="5" fill="#00FFFF"/>
+  <rect x="1140" y="145" width="5" height="5" fill="#00FFFF"/>
+  <rect x="1140" y="165" width="5" height="5" fill="#00FFFF"/>
+  
+  <!-- Bottom Left Corner -->
+  <rect x="110" y="796" width="200" height="2" fill="#00FFFF"/>
+  <rect x="110" y="748" width="2" height="50" fill="#00FFFF"/>
+  <rect x="148" y="728" width="5" height="5" fill="#00FFFF"/>
+  <rect x="148" y="748" width="5" height="5" fill="#00FFFF"/>
+  <rect x="148" y="768" width="5" height="5" fill="#00FFFF"/>
+  
+  <!-- Bottom Right Corner -->
+  <rect x="984" y="796" width="200" height="2" fill="#00FFFF"/>
+  <rect x="1182" y="748" width="2" height="50" fill="#00FFFF"/>
+  <rect x="1140" y="728" width="5" height="5" fill="#00FFFF"/>
+  <rect x="1140" y="748" width="5" height="5" fill="#00FFFF"/>
+  <rect x="1140" y="768" width="5" height="5" fill="#00FFFF"/>
+  
+  <!-- Decorative connection lines -->
+  <line x1="175" y1="285" x2="210" y2="240" stroke="#00FFFF" stroke-width="1.5"/>
+  <circle cx="175" cy="285" r="4" fill="#00FFFF"/>
+  
+  <line x1="1119" y1="285" x2="1084" y2="240" stroke="#00FFFF" stroke-width="1.5"/>
+  <circle cx="1119" cy="285" r="4" fill="#00FFFF"/>
+</g>
+
+<!-- Background Pattern (subtle) -->
+<g opacity="0.02">
+  <circle cx="950" cy="460" r="106" fill="#00FFFF"/>
+  <circle cx="1048" cy="747" r="45" fill="#00FFFF"/>
+  <circle cx="855" cy="652" r="45" fill="#00FFFF"/>
+  <circle cx="522" cy="407" r="71" fill="#00FFFF"/>
+  <circle cx="228" cy="733" r="71" fill="#00FFFF"/>
+</g>
+
+<!-- Certificate Content -->
+
+<!-- Title -->
+<text x="647" y="190" class="certificate-title" text-anchor="middle">CERTIFICATE</text>
+
+<!-- Type/Subtitle -->
+<text x="647" y="245" class="certificate-type" text-anchor="middle">{{CERTIFICATE_TYPE}}</text>
+
+<!-- Separator Line -->
+<line x1="400" y1="270" x2="894" y2="270" stroke="#00FFFF" stroke-width="0.5" opacity="0.3"/>
+
+<!-- Presented To Label -->
+<text x="647" y="320" class="presented-label" text-anchor="middle">PROUDLY PRESENTED TO</text>
+
+<!-- Recipient Name -->
+<text x="647" y="415" class="recipient-name" text-anchor="middle">{{RECIPIENT_NAME}}</text>
+
+<!-- Description Line -->
+<line x1="300" y1="445" x2="994" y2="445" stroke="#00FFFF" stroke-width="0.5" opacity="0.2"/>
+
+<!-- Description -->
+<text x="647" y="475" class="certificate-description" text-anchor="middle">{{CERTIFICATE_DESCRIPTION}}</text>
+
+<!-- Certificate ID -->
+<text x="647" y="500" class="certificate-id" text-anchor="middle">Certificate ID: {{CERTIFICATE_ID}}</text>
+
+<!-- Main Separator -->
+<line x1="350" y1="540" x2="944" y2="540" stroke="#00FFFF" stroke-width="1" opacity="0.2"/>
+
+<!-- Bottom Section with 3 columns -->
+
+<!-- Left: Issuer Organization -->
+<g transform="translate(350, 580)">
+  <text x="0" y="0" class="signature-label" text-anchor="middle">{{ISSUER_ORGANIZATION}}</text>
+  <text x="0" y="35" class="signature-name" text-anchor="middle">{{ISSUER_NAME}}</text>
+  <line x1="-80" y1="45" x2="80" y2="45" stroke="#00FFFF" stroke-width="0.8" opacity="0.5"/>
+</g>
+
+<!-- Center: Logo -->
+<g transform="translate(647, 595)">
+  <circle cx="0" cy="0" r="40" fill="none" stroke="#00FFFF" stroke-width="2" opacity="0.6"/>
+  <text x="0" y="8" font-family="Raleway, sans-serif" font-size="16" font-weight="600" fill="#00FFFF" text-anchor="middle" letter-spacing="2">LOGO</text>
+</g>
+
+<!-- Right: Issue Date -->
+<g transform="translate(944, 580)">
+  <text x="0" y="0" class="signature-label" text-anchor="middle">ISSUE DATE</text>
+  <text x="0" y="35" class="signature-name" text-anchor="middle">{{ISSUE_DATE}}</text>
+  <line x1="-80" y1="45" x2="80" y2="45" stroke="#00FFFF" stroke-width="0.8" opacity="0.5"/>
+</g>
+
+<!-- Status Badge at Bottom -->
+<g transform="translate(647, 710)">
+  <rect x="-100" y="-18" width="200" height="36" fill="none" stroke="#00FFFF" stroke-width="1" opacity="0.4" rx="18"/>
+  <text x="0" y="6" class="status-text" text-anchor="middle">{{CERTIFICATE_STATUS}}</text>
+</g>
+
+</svg>

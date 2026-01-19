@@ -1,0 +1,8 @@
+{
+  "index": {
+    "fields": ["docType", "orgId"]
+  },
+  "ddoc": "indexUserByOrgDoc",
+  "name": "indexUserByOrg",
+  "type": "json"
+}

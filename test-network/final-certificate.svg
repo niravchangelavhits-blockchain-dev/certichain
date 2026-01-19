@@ -1,0 +1,1 @@
+{"success":false,"message":"Failed to generate certificate SVG","details":"2 UNKNOWN: evaluate call to endorser returned error: chaincode response 500, Error handling success response. Value did not match schema:\n1. return: templateId is required"}

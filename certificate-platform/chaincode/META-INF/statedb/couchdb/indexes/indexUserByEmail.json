@@ -1,0 +1,8 @@
+{
+  "index": {
+    "fields": ["docType", "email"]
+  },
+  "ddoc": "indexUserByEmailDoc",
+  "name": "indexUserByEmail",
+  "type": "json"
+}
