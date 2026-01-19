@@ -23,7 +23,7 @@ const verifyCertificate = asyncHandler(async (req, res) => {
         success: true,
         data: {
           valid: false,
-          message: 'Certificate not found',
+            message: 'Record not found',
           verifiedAt: new Date().toISOString(),
         },
       });
@@ -36,7 +36,7 @@ const verifyCertificate = asyncHandler(async (req, res) => {
       );
     }
 
-    logger.info(`Certificate ${id} verified: ${result.valid ? 'VALID' : 'INVALID'}`);
+    logger.info(`Record ${id} verified: ${result.valid ? 'VALID' : 'INVALID'}`);
 
     res.json({
       success: true,
@@ -50,7 +50,7 @@ const verifyCertificate = asyncHandler(async (req, res) => {
       data: {
         valid: false,
         message: error.message.includes('does not exist')
-          ? 'Certificate not found'
+          ? 'Record not found'
           : 'Verification failed',
         verifiedAt: new Date().toISOString(),
       },
@@ -141,7 +141,7 @@ const verifyByTransactionHash = asyncHandler(async (req, res) => {
         success: true,
         data: {
           valid: false,
-          message: 'No certificate found for this transaction',
+          message: 'No record found for this transaction',
           verifiedAt: new Date().toISOString(),
         },
       });
@@ -182,7 +182,7 @@ const verifyDocumentHash = asyncHandler(async (req, res) => {
   const { certificateId, documentHash } = req.body;
 
   if (!certificateId || !documentHash) {
-    throw new ApiError(400, 'Certificate ID and document hash are required');
+    throw new ApiError(400, 'Record ID and document hash are required');
   }
 
   // Use org1 for public verification
@@ -200,7 +200,7 @@ const verifyDocumentHash = asyncHandler(async (req, res) => {
         success: true,
         data: {
           valid: false,
-          message: 'Certificate not found',
+          message: 'Record not found',
           verifiedAt: new Date().toISOString(),
         },
       });
@@ -216,8 +216,8 @@ const verifyDocumentHash = asyncHandler(async (req, res) => {
         certificateStatus: certificate.status,
         message: hashMatch
           ? certificate.status === 'ACTIVE'
-            ? 'Document hash verified and certificate is active'
-            : 'Document hash matches but certificate is revoked'
+            ? 'Document hash verified and record is active'
+            : 'Document hash matches but record is revoked'
           : 'Document hash does not match',
         verifiedAt: new Date().toISOString(),
       },
@@ -252,7 +252,7 @@ const getVerificationData = asyncHandler(async (req, res) => {
         success: true,
         data: {
           valid: false,
-          message: `${type === 'nft' ? 'NFT' : type === 'transaction' ? 'Transaction' : 'Certificate'} not found`,
+          message: `${type === 'nft' ? 'NFT' : type === 'transaction' ? 'Transaction' : 'Record'} not found`,
         },
       });
     }
@@ -332,7 +332,7 @@ const universalVerify = asyncHandler(async (req, res) => {
     try {
       result = await gateway.evaluateTransaction(orgName, 'VerifyCertificate', identifier);
     } catch (error) {
-      logger.debug(`Not a certificate ID: ${identifier}`);
+      logger.debug(`Not a record ID: ${identifier}`);
     }
   } else if (identifier.startsWith('NFT-')) {
     verificationType = 'nft';
@@ -385,7 +385,7 @@ const universalVerify = asyncHandler(async (req, res) => {
       success: true,
       data: {
         valid: false,
-        message: 'No certificate, NFT, or transaction found with this identifier',
+        message: 'No record, NFT, or transaction found with this identifier',
         verifiedAt: new Date().toISOString(),
       },
     });

@@ -30,8 +30,8 @@ const MyCertificates: React.FC = () => {
         setCertificates(response.data);
       }
     } catch (error: any) {
-      console.error('Failed to fetch certificates:', error);
-      toast.error(error.message || 'Failed to fetch certificates');
+      console.error('Failed to fetch records:', error);
+      toast.error(error.message || 'Failed to fetch records');
     } finally {
       setLoading(false);
     }
@@ -75,8 +75,8 @@ const MyCertificates: React.FC = () => {
     <div className="space-y-6">
       {/* Header */}
       <div>
-        <h2 className="text-2xl font-bold text-white">My Certificates</h2>
-        <p className="text-gray-400">View and share your blockchain-verified certificates</p>
+        <h2 className="text-2xl font-bold text-white">My Records</h2>
+        <p className="text-gray-400">View and share your blockchain-verified records</p>
       </div>
 
       {/* Search */}
@@ -84,7 +84,7 @@ const MyCertificates: React.FC = () => {
         <Search className="absolute left-3 top-1/2 transform -translate-y-1/2 w-5 h-5 text-gray-500" />
         <input
           type="text"
-          placeholder="Search your certificates..."
+          placeholder="Search your records..."
           value={searchTerm}
           onChange={(e) => setSearchTerm(e.target.value)}
           className="w-full pl-10 pr-4 py-2 bg-dark-200 border border-gray-700 rounded-lg text-white placeholder-gray-500 focus:outline-none focus:border-primary-500"
@@ -116,7 +116,7 @@ const MyCertificates: React.FC = () => {
           {totalPages > 1 && (
             <div className="flex items-center justify-between mt-6 bg-dark-200 rounded-lg p-4 border border-gray-700">
               <div className="text-sm text-gray-400">
-                Showing {startIndex + 1}-{Math.min(startIndex + ITEMS_PER_PAGE, filteredCertificates.length)} of {filteredCertificates.length} certificates
+                Showing {startIndex + 1}-{Math.min(startIndex + ITEMS_PER_PAGE, filteredCertificates.length)} of {filteredCertificates.length} records
               </div>
               <div className="flex items-center gap-2">
                 <button
@@ -162,7 +162,7 @@ const MyCertificates: React.FC = () => {
         <div className="bg-dark-200 rounded-xl p-8 text-center border border-gray-700">
           <Award className="w-16 h-16 mx-auto text-gray-600 mb-4" />
           <p className="text-gray-400">
-            {searchTerm ? 'No certificates match your search.' : "You don't have any certificates yet."}
+            {searchTerm ? 'No records match your search.' : "You don't have any records yet."}
           </p>
         </div>
       )}

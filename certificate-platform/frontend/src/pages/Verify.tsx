@@ -104,8 +104,8 @@ const Verify: React.FC = () => {
           <div className="inline-flex items-center justify-center w-16 h-16 bg-primary-600 rounded-full mb-4">
             <Shield className="w-8 h-8 text-white" />
           </div>
-          <h1 className="text-3xl font-bold text-white">Certificate Verification</h1>
-          <p className="text-gray-400 mt-2">Verify the authenticity of blockchain certificates</p>
+          <h1 className="text-3xl font-bold text-white">Record Verification</h1>
+          <p className="text-gray-400 mt-2">Verify authenticity of blockchain records</p>
         </div>
 
         {/* Search Box */}
@@ -114,7 +114,7 @@ const Verify: React.FC = () => {
           <div className="flex flex-wrap gap-2 mb-4">
             {[
               { key: 'auto', label: 'Auto-detect' },
-              { key: 'certificate', label: 'Certificate ID' },
+              { key: 'certificate', label: 'Record ID' },
               { key: 'nft', label: 'NFT Token ID' },
               { key: 'transaction', label: 'Transaction Hash' },
             ].map((tab) => (
@@ -140,10 +140,10 @@ const Verify: React.FC = () => {
                 value={searchId}
                 onChange={(e) => setSearchId(e.target.value)}
                 placeholder={
-                  verifyType === 'certificate' ? 'Enter Certificate ID (e.g., CERT-DEG-00001)' :
+                  verifyType === 'certificate' ? 'Enter Record ID (e.g., CERT-DEG-00001)' :
                   verifyType === 'nft' ? 'Enter NFT Token ID (e.g., NFT-DEG-00001)' :
                   verifyType === 'transaction' ? 'Enter Transaction Hash' :
-                  'Enter Certificate ID, NFT Token ID, or Transaction Hash'
+                  'Enter Record ID, NFT Token ID, or Transaction Hash'
                 }
                 className="w-full pl-10 pr-4 py-3 bg-dark-100 border border-gray-600 rounded-lg text-white placeholder-gray-500 focus:outline-none focus:border-primary-500"
               />
@@ -192,10 +192,10 @@ const Verify: React.FC = () => {
               </div>
             </div>
 
-            {/* Certificate Details */}
+            {/* Record Details */}
             {result.certificate && (
               <div className="p-6">
-                {/* Certificate Image */}
+                {/* Record Image */}
                 <IPFSImage
                   src={result.imageUrl}
                   alt={result.certificate.title}
@@ -417,11 +417,11 @@ const Verify: React.FC = () => {
                     <div className="space-y-3">
                       <div className="flex items-center justify-between p-3 bg-dark-200 rounded-lg">
                         <div className="flex-1 min-w-0">
-                          <p className="text-xs text-gray-500">Certificate ID</p>
+                          <p className="text-xs text-gray-500">Record ID</p>
                           <p className="text-white font-mono text-sm truncate">{result.certificate.certificateId}</p>
                         </div>
                         <button
-                          onClick={() => copyToClipboard(result.certificate!.certificateId, 'Certificate ID')}
+                          onClick={() => copyToClipboard(result.certificate!.certificateId, 'Record ID')}
                           className="ml-2 p-2 hover:bg-dark-100 rounded transition-colors"
                         >
                           <Copy className="w-4 h-4 text-gray-400 hover:text-white" />
@@ -511,7 +511,7 @@ const Verify: React.FC = () => {
             <div className="mt-6 p-4 bg-dark-100 rounded-lg">
               <p className="text-sm text-gray-400">
                 <span className="text-primary-400 font-medium">Note:</span> This verification is performed
-                directly on the Hyperledger Fabric blockchain. The certificate's hash and status are
+                directly on the Hyperledger Fabric blockchain. The record's hash and status are
                 cryptographically verified to ensure authenticity.
               </p>
             </div>

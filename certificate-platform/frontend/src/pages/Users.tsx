@@ -272,14 +272,14 @@ const AddUserModal: React.FC<AddUserModalProps> = ({ orgId, onClose, onSuccess }
                 onChange={(e) => setFormData({ ...formData, role: e.target.value as 'ADMIN' | 'ISSUER' | 'OWNER' })}
                 className="w-full pl-10 pr-4 py-3 bg-dark-100 border border-gray-600 rounded-lg text-white focus:outline-none focus:border-primary-500 appearance-none"
               >
-                <option value="OWNER">Certificate Owner</option>
+                <option value="OWNER">Record Owner</option>
                 <option value="ISSUER">Issuer</option>
                 <option value="ADMIN">Admin</option>
               </select>
             </div>
             <p className="mt-2 text-xs text-gray-400">
-              {formData.role === 'OWNER' && 'Can view and share their certificates'}
-              {formData.role === 'ISSUER' && 'Can issue certificates to owners'}
+              {formData.role === 'OWNER' && 'Can view and share their records'}
+              {formData.role === 'ISSUER' && 'Can issue records to owners'}
               {formData.role === 'ADMIN' && 'Full access to manage organization'}
             </p>
           </div>

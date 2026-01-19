@@ -44,8 +44,8 @@ const Templates: React.FC = () => {
       {/* Header */}
       <div className="flex flex-col md:flex-row md:items-center md:justify-between gap-4">
         <div>
-          <h2 className="text-2xl font-bold text-white">Certificate Templates</h2>
-          <p className="text-gray-400">Manage certificate templates for your organization</p>
+          <h2 className="text-2xl font-bold text-white">Record Templates</h2>
+          <p className="text-gray-400">Manage record templates for your organization</p>
         </div>
         <button
           onClick={() => setShowModal(true)}
@@ -183,8 +183,8 @@ const TemplateCard: React.FC<TemplateCardProps> = ({ template }) => {
               // Create a sample preview with dummy data
               const previewData = {
                 type: 'COURSE',
-                title: 'Sample Certificate',
-                description: 'This is a sample certificate to show how the template looks with actual data.',
+                title: 'Sample Record',
+                description: 'This is a sample record to show how the template looks with actual data.',
                 issuerName: 'Sample Organization',
                 issuerOrganization: 'Sample Org',
                 issueDate: new Date().toLocaleDateString('en-US', {
@@ -192,10 +192,10 @@ const TemplateCard: React.FC<TemplateCardProps> = ({ template }) => {
                   month: 'long',
                   day: 'numeric',
                 }),
-                certificateStatus: 'ACTIVE',
+                recordStatus: 'ACTIVE',
                 recipientName: 'John Doe',
                 recipientEmail: 'john.doe@example.com',
-                certificateId: 'CERT-CRS-00001',
+                recordId: 'CERT-CRS-00001',
               };
               
               // Open preview in new window with template
@@ -215,7 +215,7 @@ const TemplateCard: React.FC<TemplateCardProps> = ({ template }) => {
                         Recipient: John Doe<br>
                         Issuer: Sample Organization<br>
                         Date: ${new Date().toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric' })}<br>
-                        Certificate ID: CERT-CRS-00001
+                        Record ID: CERT-CRS-00001
                       </p>
                     </body>
                   </html>
@@ -372,7 +372,7 @@ const UploadTemplateModal: React.FC<UploadTemplateModalProps> = ({ onClose, onSu
               value={name}
               onChange={(e) => setName(e.target.value)}
               required
-              placeholder="e.g., Course Completion Certificate"
+              placeholder="e.g., Course Completion Record"
               className="w-full px-4 py-3 bg-dark-100 border border-gray-600 rounded-lg text-white placeholder-gray-500 focus:outline-none focus:border-primary-500"
             />
           </div>

@@ -99,8 +99,8 @@ const Dashboard: React.FC = () => {
         </h2>
         <p className="text-primary-100">
           {user?.role === 'OWNER'
-            ? 'View and share your blockchain-verified certificates.'
-            : 'Manage certificates and users for your organization.'}
+            ? 'View and share your blockchain-verified records.'
+            : 'Manage records and users for your organization.'}
         </p>
       </div>
 
@@ -108,19 +108,19 @@ const Dashboard: React.FC = () => {
       {(user?.role === 'ADMIN' || user?.role === 'ISSUER') && stats && (
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
           <StatCard
-            title="Total Certificates"
+            title="Total Records"
             value={stats.totalCertificates}
             icon={Award}
             color="bg-blue-500"
           />
           <StatCard
-            title="Active Certificates"
+            title="Active Records"
             value={stats.activeCertificates}
             icon={CheckCircle}
             color="bg-green-500"
           />
           <StatCard
-            title="Revoked Certificates"
+            title="Revoked Records"
             value={stats.revokedCertificates}
             icon={AlertCircle}
             color="bg-red-500"
@@ -138,11 +138,11 @@ const Dashboard: React.FC = () => {
         </div>
       )}
 
-      {/* Recent Certificates */}
+      {/* Recent Records */}
       <div>
         <div className="flex items-center justify-between mb-6">
           <h3 className="text-xl font-semibold text-white">
-            {user?.role === 'OWNER' ? 'My Certificates' : 'Recent Certificates'}
+            {user?.role === 'OWNER' ? 'My Records' : 'Recent Records'}
           </h3>
         </div>
 
@@ -161,8 +161,8 @@ const Dashboard: React.FC = () => {
             <Award className="w-16 h-16 mx-auto text-gray-600 mb-4" />
             <p className="text-gray-400">
               {user?.role === 'OWNER'
-                ? 'You don\'t have any certificates yet.'
-                : 'No certificates have been issued yet.'}
+                ? 'You don\'t have any records yet.'
+                : 'No records have been issued yet.'}
             </p>
           </div>
         )}
@@ -174,8 +174,8 @@ const Dashboard: React.FC = () => {
           <h3 className="text-lg font-semibold text-white mb-4">Quick Actions</h3>
           <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
             <QuickActionCard
-              title="Issue Certificate"
-              description="Create a new blockchain certificate"
+              title="Issue Record"
+              description="Create a new blockchain record"
               href="/certificates?action=new"
               icon={Award}
             />

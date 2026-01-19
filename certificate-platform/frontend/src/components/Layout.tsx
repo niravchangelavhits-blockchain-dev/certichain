@@ -30,9 +30,9 @@ const Layout: React.FC<LayoutProps> = ({ children }) => {
 
   const navigation = [
     { name: 'Dashboard', href: '/dashboard', icon: LayoutDashboard, roles: ['ADMIN', 'ISSUER', 'OWNER'] },
-    { name: 'Certificates', href: '/certificates', icon: Award, roles: ['ADMIN', 'ISSUER'] },
+    { name: 'Records', href: '/certificates', icon: Award, roles: ['ADMIN', 'ISSUER'] },
     { name: 'Document', href: '/document-nft', icon: FileJson, roles: ['ADMIN', 'ISSUER'] },
-    { name: 'My Certificates', href: '/my-certificates', icon: Award, roles: ['OWNER'] },
+    { name: 'My Records', href: '/my-certificates', icon: Award, roles: ['OWNER'] },
     { name: 'Templates', href: '/templates', icon: FileText, roles: ['ADMIN'] },
     { name: 'Users', href: '/users', icon: Users, roles: ['ADMIN'] },
   ];

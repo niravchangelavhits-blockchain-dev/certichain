@@ -65,7 +65,7 @@ const Certificates: React.FC = () => {
         setCertificates(certsWithNFT);
       }
     } catch (error) {
-      toast.error('Failed to load certificates');
+      toast.error('Failed to load records');
     } finally {
       setLoading(false);
     }
@@ -79,13 +79,13 @@ const Certificates: React.FC = () => {
     try {
       const response = await certificateService.revoke(certificateId);
       if (response.success) {
-        toast.success('Certificate revoked successfully');
+        toast.success('Record revoked successfully');
         fetchCertificates();
       } else {
-        toast.error(response.message || 'Failed to revoke certificate');
+        toast.error(response.message || 'Failed to revoke record');
       }
     } catch (error) {
-      toast.error('Failed to revoke certificate');
+      toast.error('Failed to revoke record');
     }
   };
 
@@ -121,15 +121,15 @@ const Certificates: React.FC = () => {
       {/* Header */}
       <div className="flex flex-col md:flex-row md:items-center md:justify-between gap-4">
         <div>
-          <h2 className="text-2xl font-bold text-white">Certificates</h2>
-          <p className="text-gray-400">Manage and issue blockchain-verified certificates</p>
+          <h2 className="text-2xl font-bold text-white">Records</h2>
+          <p className="text-gray-400">Manage and issue blockchain-verified records</p>
         </div>
         <button
           onClick={() => setShowModal(true)}
           className="flex items-center px-4 py-2 bg-primary-600 hover:bg-primary-700 text-white rounded-lg transition-colors"
         >
           <Plus className="w-5 h-5 mr-2" />
-          Issue Certificate
+          Issue Record
         </button>
       </div>
 
@@ -139,7 +139,7 @@ const Certificates: React.FC = () => {
           <Search className="absolute left-3 top-1/2 transform -translate-y-1/2 w-5 h-5 text-gray-500" />
           <input
             type="text"
-            placeholder="Search certificates..."
+            placeholder="Search records..."
             value={searchTerm}
             onChange={(e) => setSearchTerm(e.target.value)}
             className="w-full pl-10 pr-4 py-2 bg-dark-200 border border-gray-700 rounded-lg text-white placeholder-gray-500 focus:outline-none focus:border-primary-500"
@@ -179,7 +179,7 @@ const Certificates: React.FC = () => {
           {totalPages > 1 && (
             <div className="flex items-center justify-between mt-6 bg-dark-200 rounded-lg p-4 border border-gray-700">
               <div className="text-sm text-gray-400">
-                Showing {startIndex + 1}-{Math.min(startIndex + ITEMS_PER_PAGE, filteredCertificates.length)} of {filteredCertificates.length} certificates
+                Showing {startIndex + 1}-{Math.min(startIndex + ITEMS_PER_PAGE, filteredCertificates.length)} of {filteredCertificates.length} records
               </div>
               <div className="flex items-center gap-2">
                 <button
@@ -230,11 +230,11 @@ const Certificates: React.FC = () => {
       ) : (
         <div className="bg-dark-200 rounded-xl p-8 text-center border border-gray-700">
           <Award className="w-16 h-16 mx-auto text-gray-600 mb-4" />
-          <p className="text-gray-400">No certificates found</p>
+          <p className="text-gray-400">No records found</p>
         </div>
       )}
 
-      {/* Issue Certificate Modal */}
+      {/* Issue Record Modal */}
       {showModal && (
         <IssueCertificateModal
           onClose={() => setShowModal(false)}
@@ -313,13 +313,13 @@ const IssueCertificateModal: React.FC<IssueCertificateModalProps> = ({ onClose, 
     try {
       const response = await certificateService.issue(formData);
       if (response.success) {
-        toast.success('Certificate issued successfully!');
+        toast.success('Record issued successfully!');
         onSuccess();
       } else {
-        toast.error(response.message || 'Failed to issue certificate');
+        toast.error(response.message || 'Failed to issue record');
       }
     } catch (error) {
-      toast.error('Failed to issue certificate');
+      toast.error('Failed to issue record');
     } finally {
       setLoading(false);
     }
@@ -346,7 +346,7 @@ const IssueCertificateModal: React.FC<IssueCertificateModalProps> = ({ onClose, 
     <div className="fixed inset-0 bg-black bg-opacity-50 flex items-center justify-center z-50 p-4">
       <div className="bg-dark-200 rounded-xl w-full max-w-2xl max-h-[90vh] overflow-y-auto">
         <div className="flex items-center justify-between p-6 border-b border-gray-700">
-          <h3 className="text-xl font-semibold text-white">Issue New Certificate</h3>
+          <h3 className="text-xl font-semibold text-white">Issue New Record</h3>
           <button onClick={onClose} className="text-gray-400 hover:text-white">
             <X className="w-6 h-6" />
           </button>
@@ -634,7 +634,7 @@ const IssueCertificateModal: React.FC<IssueCertificateModalProps> = ({ onClose, 
                   Issuing...
                 </>
               ) : (
-                'Issue Certificate'
+                'Issue Record'
               )}
             </button>
           </div>

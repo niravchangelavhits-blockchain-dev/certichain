@@ -211,11 +211,11 @@ const DocumentNFT: React.FC = () => {
           const tokenId = response.data.verification.tokenId;
           const verifyUrl = response.data.verification.verifyUrl;
           
-          // Get transaction hash from certificate or NFT data
+          // Get transaction hash from record or NFT data
           const txHash = response.data?.certificate?.txId || response.data?.nft?.txId;
           
-          // Show Certificate ID
-          toast.success(`Certificate ID: ${certId}`, {
+          // Show Record ID
+          toast.success(`Record ID: ${certId}`, {
             duration: 5000,
           });
           

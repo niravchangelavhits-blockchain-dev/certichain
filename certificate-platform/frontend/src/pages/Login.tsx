@@ -42,7 +42,7 @@ const Login: React.FC = () => {
             <Shield className="w-8 h-8 text-white" />
           </div>
           <h1 className="text-3xl font-bold text-white">CertChain</h1>
-          <p className="text-gray-400 mt-2">Blockchain Verified Certificates</p>
+          <p className="text-gray-400 mt-2">Blockchain Verified Records</p>
         </div>
 
         {/* Login Form */}
@@ -142,7 +142,7 @@ const Login: React.FC = () => {
             to="/verify"
             className="text-primary-400 hover:text-primary-300 text-sm"
           >
-            Verify a certificate without signing in
+            Verify a record without signing in
           </Link>
         </div>
       </div>

@@ -1177,13 +1177,13 @@ func (s *SmartContract) VerifyCertificate(ctx contractapi.TransactionContextInte
 
 	certificate, err := s.GetCertificate(ctx, certificateID)
 	if err != nil {
-		result.Message = fmt.Sprintf("Certificate not found: %v", err)
+		result.Message = fmt.Sprintf("Record not found: %v", err)
 		return result, nil
 	}
 	result.Certificate = certificate
 
 	if certificate.Status != "ACTIVE" {
-		result.Message = fmt.Sprintf("Certificate is %s", certificate.Status)
+		result.Message = fmt.Sprintf("Record is %s", certificate.Status)
 		return result, nil
 	}
 
@@ -1197,7 +1197,7 @@ func (s *SmartContract) VerifyCertificate(ctx contractapi.TransactionContextInte
 	}
 
 	result.Valid = true
-	result.Message = "Certificate is valid and active"
+	result.Message = "Record is valid and active"
 
 	return result, nil
 }
@@ -1223,18 +1223,18 @@ func (s *SmartContract) VerifyNFT(ctx contractapi.TransactionContextInterface, t
 
 	certificate, err := s.GetCertificate(ctx, nft.CertificateID)
 	if err != nil {
-		result.Message = fmt.Sprintf("Associated certificate not found: %v", err)
+		result.Message = fmt.Sprintf("Associated record not found: %v", err)
 		return result, nil
 	}
 	result.Certificate = certificate
 
 	if certificate.Status != "ACTIVE" {
-		result.Message = fmt.Sprintf("Associated certificate is %s", certificate.Status)
+		result.Message = fmt.Sprintf("Associated record is %s", certificate.Status)
 		return result, nil
 	}
 
 	result.Valid = true
-	result.Message = "NFT and certificate are valid and active"
+	result.Message = "Record are valid and active"
 
 	return result, nil
 }

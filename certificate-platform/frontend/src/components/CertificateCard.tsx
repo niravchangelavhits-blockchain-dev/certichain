@@ -54,7 +54,7 @@ const CertificateCard: React.FC<CertificateCardProps> = ({
         isRevoked ? 'border-red-500/50' : 'border-gray-700'
       } hover:border-primary-500/50 transition-colors`}
     >
-      {/* Certificate Image */}
+      {/* Record Image */}
       <div className="relative aspect-[4/3] bg-dark-100">
         <IPFSImage
           key={`${certificate.certificateId}-${imageUrl}`}
@@ -93,7 +93,7 @@ const CertificateCard: React.FC<CertificateCardProps> = ({
         )}
       </div>
 
-      {/* Certificate Details */}
+      {/* Record Details */}
       <div className="p-4 space-y-3">
         <h3 className="text-lg font-semibold text-white truncate">{certificate.title}</h3>
         <p className="text-sm text-gray-400 line-clamp-2">{certificate.description}</p>
