@@ -7,10 +7,10 @@ export default defineConfig({
     allowedHosts: [
       "svelte-lucas-expositively.ngrok-free.dev"
     ],
-    port: 5173,
+    port: 5174,
     proxy: {
       '/api': {
-        target: 'http://localhost:3001',
+        target: 'http://localhost:3002',
         changeOrigin: true,
       },
     },

@@ -1,0 +1,78 @@
+vhits@VhitsBlockchain:~/certichain/test-network$ ./network.sh down && ./network.
+sh up createChannel -ca -s couchdb
+Using docker and docker-compose
+Stopping network
+ERROR: Named volume "certchain_peer0.org1.example.com:/var/hyperledger/production:rw" is used in service "peer0.org1.example.com" but no declaration was found in the volumes section.
+Error response from daemon: get docker_orderer.example.com: no such volume
+Error response from daemon: get docker_peer0.org1.example.com: no such volume
+Error response from daemon: get docker_peer0.org2.example.com: no such volume
+Removing remaining containers
+Removing generated chaincode docker images
+docker: 'docker kill' requires at least 1 argument
+
+Usage:  docker kill [OPTIONS] CONTAINER [CONTAINER...]
+
+See 'docker kill --help' for more information
+Using docker and docker-compose
+Creating channel 'mychannel'.
+If network is not up, starting nodes with CLI timeout of '5' tries and CLI delay of '3' seconds and using database 'couchdb with crypto from 'Certificate Authorities'
+Bringing network down to sync certs with containers
+ERROR: Named volume "certchain_peer0.org2.example.com:/var/hyperledger/production:rw" is used in service "peer0.org2.example.com" but no declaration was found in the volumes section.
+Error response from daemon: get docker_orderer.example.com: no such volume
+Error response from daemon: get docker_peer0.org1.example.com: no such volume
+Error response from daemon: get docker_peer0.org2.example.com: no such volume
+Removing remaining containers
+Removing generated chaincode docker images
+docker: 'docker kill' requires at least 1 argument
+
+Usage:  docker kill [OPTIONS] CONTAINER [CONTAINER...]
+
+See 'docker kill --help' for more information
+Bringing up network
+LOCAL_VERSION=v2.5.14
+DOCKER_IMAGE_VERSION=v2.5.14
+CA_LOCAL_VERSION=v1.5.15
+CA_DOCKER_IMAGE_VERSION=v1.5.16
+Local fabric-ca binaries and docker images are out of sync. This may cause problems.
+Generating certificates using Fabric CA
+Creating network "certchain" with the default driver
+WARNING: Found orphan containers (blocinfra_couchdb0, blocinfra_couchdb1, blocinfra_peer0.org1.example.com, blocinfra_orderer.example.com, blocinfra_cli, blocinfra_peer0.org2.example.com) for this project. If you removed or renamed this service in your compose file, you can run this command with the --remove-orphans flag to clean it up.
+Recreating blocinfra_ca_org2 ... 
+Recreating blocinfra_ca_org1 ... 
+Recreating blocinfra_ca_orderer ... 
+
+ERROR: for blocinfra_ca_org2  'ContainerConfig'
+
+ERROR: for blocinfra_ca_org1  'ContainerConfig'
+
+ERROR: for blocinfra_ca_orderer  'ContainerConfig'
+
+ERROR: for ca_org2  'ContainerConfig'
+
+ERROR: for ca_org1  'ContainerConfig'
+
+ERROR: for ca_orderer  'ContainerConfig'
+Traceback (most recent call last):
+  File "docker-compose", line 3, in <module>
+  File "compose/cli/main.py", line 81, in main
+  File "compose/cli/main.py", line 203, in perform_command
+  File "compose/metrics/decorator.py", line 18, in wrapper
+  File "compose/cli/main.py", line 1186, in up
+  File "compose/cli/main.py", line 1182, in up
+  File "compose/project.py", line 702, in up
+  File "compose/parallel.py", line 108, in parallel_execute
+  File "compose/parallel.py", line 206, in producer
+  File "compose/project.py", line 688, in do
+  File "compose/service.py", line 581, in execute_convergence_plan
+  File "compose/service.py", line 503, in _execute_convergence_recreate
+  File "compose/parallel.py", line 108, in parallel_execute
+  File "compose/parallel.py", line 206, in producer
+  File "compose/service.py", line 496, in recreate
+  File "compose/service.py", line 615, in recreate_container
+  File "compose/service.py", line 334, in create_container
+  File "compose/service.py", line 922, in _get_container_create_options
+  File "compose/service.py", line 962, in _build_container_volume_options
+  File "compose/service.py", line 1549, in merge_volume_bindings
+  File "compose/service.py", line 1579, in get_container_data_volumes
+KeyError: 'ContainerConfig'
+[300619] Failed to execute script docker-compose

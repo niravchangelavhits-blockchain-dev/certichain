@@ -7,11 +7,11 @@ version: '3.7'
 
 networks:
   test:
-    name: fabric_test
+    name: certchain
 
 services:
   couchdb0:
-    container_name: couchdb0
+    container_name: certchain_couchdb0
     image: couchdb:3.1.1
     labels:
       service: hyperledger-fabric
@@ -23,7 +23,7 @@ services:
     # Comment/Uncomment the port mapping if you want to hide/expose the CouchDB service,
     # for example map it to utilize Fauxton User Interface in dev environments.
     ports:
-      - "5984:5984"
+      - "21001:5984"
     networks:
       - test
 
@@ -40,7 +40,7 @@ services:
       - couchdb0
 
   couchdb1:
-    container_name: couchdb1
+    container_name: certchain_couchdb1
     image: couchdb:3.1.1
     labels:
       service: hyperledger-fabric
@@ -52,7 +52,7 @@ services:
     # Comment/Uncomment the port mapping if you want to hide/expose the CouchDB service,
     # for example map it to utilize Fauxton User Interface in dev environments.
     ports:
-      - "7984:5984"
+      - "21010:5984"
     networks:
       - test
 

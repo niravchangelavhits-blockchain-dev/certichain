@@ -10,12 +10,12 @@ volumes:
 
 networks:
   test:
-    name: fabric_test
+    name: certchain
 
 services:
 
   peer0.org3.example.com:
-    container_name: peer0.org3.example.com
+    container_name: certchain_peer0.org3.example.com
     image: hyperledger/fabric-peer:latest
     labels:
       service: hyperledger-fabric
@@ -46,6 +46,6 @@ services:
     working_dir: /opt/gopath/src/github.com/hyperledger/fabric/peer
     command: peer node start
     ports:
-      - 11051:11051
+      - 21022:11051
     networks:
       - test

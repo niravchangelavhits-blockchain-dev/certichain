@@ -6,7 +6,7 @@
 version: '3.7'
 services:
   peer0.org1.example.com:
-    container_name: peer0.org1.example.com
+    container_name: certchain_peer0.org1.example.com
     image: hyperledger/fabric-peer:latest
     labels:
       service: hyperledger-fabric
@@ -19,7 +19,7 @@ services:
       - ${DOCKER_SOCK}:/host/var/run/docker.sock
 
   peer0.org2.example.com:
-    container_name: peer0.org2.example.com
+    container_name: certchain_peer0.org2.example.com
     image: hyperledger/fabric-peer:latest
     labels:
       service: hyperledger-fabric
@@ -32,7 +32,7 @@ services:
       - ${DOCKER_SOCK}:/host/var/run/docker.sock
   
   cli:
-    container_name: cli
+    container_name: certchain_cli
     image: hyperledger/fabric-tools:latest
     volumes:
       - ./docker/peercfg:/etc/hyperledger/peercfg

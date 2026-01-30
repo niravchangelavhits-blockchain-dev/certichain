@@ -7,7 +7,7 @@ version: '3.7'
 
 networks:
   test:
-    name: fabric_test
+    name: certchain
 
 services:
   couchdb4:
@@ -23,7 +23,7 @@ services:
     # Comment/Uncomment the port mapping if you want to hide/expose the CouchDB service,
     # for example map it to utilize Fauxton User Interface in dev environments.
     ports:
-      - "9984:5984"
+      - "21021:5984"
     networks:
       - test
 
